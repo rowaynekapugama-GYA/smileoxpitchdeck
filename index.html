@@ -477,6 +477,104 @@ h1 .g{background:linear-gradient(100deg,var(--ox-bright),var(--teal));-webkit-ba
 .cta:hover{transform:translateY(-2px);}
 .cta-sub{margin-top:15px;font-size:13px;color:var(--faint);}
 
+
+/* ============ GRAPHIC ANIMATIONS ============ */
+@keyframes bubbleIn{from{opacity:0;transform:translateY(10px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes stepIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(63,191,149,.55)}70%{box-shadow:0 0 0 14px rgba(63,191,149,0)}100%{box-shadow:0 0 0 0 rgba(63,191,149,0)}}
+@keyframes dotPulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.35);opacity:1}}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.14);opacity:1}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+@keyframes dashFlow{to{background-position:0 14px}}
+@keyframes plusPulse{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.22)}}
+
+/* hero orbit rings rotate */
+.orbit-ring{animation:spinSlow 80s linear infinite;}
+.ring-2{animation-duration:130s;animation-direction:reverse;}
+
+/* staggered card cascades on slide activation */
+.slide .jstep,.slide .bstep,.slide .voice-line,.slide .consult-row,.slide .leak-row,
+.slide .temp,.slide .col,.slide .ref-col,.slide .cs-col{opacity:0;}
+.slide.on .jstep,.slide.on .bstep,.slide.on .voice-line,.slide.on .consult-row,.slide.on .leak-row,
+.slide.on .temp,.slide.on .col,.slide.on .ref-col,.slide.on .cs-col{animation:stepIn .55s cubic-bezier(.3,.7,.3,1) both;}
+.slide.on .jstep:nth-child(1){animation-delay:.30s}.slide.on .jstep:nth-child(2){animation-delay:.42s}
+.slide.on .jstep:nth-child(3){animation-delay:.54s}.slide.on .jstep:nth-child(4){animation-delay:.66s}
+.slide.on .jstep:nth-child(5){animation-delay:.78s}.slide.on .jstep:nth-child(6){animation-delay:.90s}
+.slide.on .bstep:nth-child(1){animation-delay:.30s}.slide.on .bstep:nth-child(2){animation-delay:.48s}
+.slide.on .bstep:nth-child(3){animation-delay:.66s}.slide.on .bstep:nth-child(4){animation-delay:.84s}
+.slide.on .voice-line:nth-child(2){animation-delay:.35s}.slide.on .voice-line:nth-child(3){animation-delay:.55s}
+.slide.on .voice-line:nth-child(4){animation-delay:.75s}.slide.on .voice-line:nth-child(5){animation-delay:.95s}
+.slide.on .consult-row:nth-of-type(1){animation-delay:.40s}.slide.on .consult-row:nth-of-type(2){animation-delay:.55s}
+.slide.on .consult-row:nth-of-type(3){animation-delay:.70s}
+.slide.on .leak-row:nth-child(2){animation-delay:.25s}.slide.on .leak-row:nth-child(3){animation-delay:.40s}
+.slide.on .leak-row:nth-child(4){animation-delay:.55s}.slide.on .leak-row:nth-child(5){animation-delay:.70s}
+.slide.on .temp:nth-child(1){animation-delay:.55s}.slide.on .temp:nth-child(2){animation-delay:.67s}
+.slide.on .temp:nth-child(3){animation-delay:.79s}
+.slide.on .col:nth-child(1),.slide.on .ref-col:nth-child(1),.slide.on .cs-col:nth-child(1){animation-delay:.35s}
+.slide.on .col:nth-child(2),.slide.on .ref-col:nth-child(2),.slide.on .cs-col:nth-child(2){animation-delay:.45s}
+.slide.on .col:nth-child(3),.slide.on .ref-col:nth-child(3),.slide.on .cs-col:nth-child(3){animation-delay:.55s}
+.slide.on .col:nth-child(4),.slide.on .ref-col:nth-child(4),.slide.on .cs-col:nth-child(4){animation-delay:.65s}
+.slide.on .col:nth-child(5),.slide.on .ref-col:nth-child(5),.slide.on .cs-col:nth-child(5){animation-delay:.75s}
+.slide.on .col:nth-child(6),.slide.on .ref-col:nth-child(6){animation-delay:.85s}
+
+/* chat bubbles pop in sequence */
+.slide .bubble{opacity:0;}
+.slide.on .bubble{animation:bubbleIn .5s cubic-bezier(.3,.7,.3,1) both;}
+.slide.on .bubble:nth-child(1){animation-delay:.45s}.slide.on .bubble:nth-child(2){animation-delay:.70s}
+.slide.on .bubble:nth-child(3){animation-delay:.95s}.slide.on .bubble:nth-child(4){animation-delay:1.20s}
+.slide.on .bubble:nth-child(5){animation-delay:1.45s}.slide.on .bubble:nth-child(6){animation-delay:1.70s}
+
+/* horizontal bars grow */
+.bar i,.leak-bar i{transform:scaleX(0);transform-origin:left center;transition:transform .9s cubic-bezier(.25,.8,.25,1);}
+.slide.on .bar i,.slide.on .leak-bar i{transform:scaleX(1);}
+.slide.on .score-row:nth-of-type(1) .bar i{transition-delay:.40s}
+.slide.on .score-row:nth-of-type(2) .bar i{transition-delay:.50s}
+.slide.on .score-row:nth-of-type(3) .bar i{transition-delay:.60s}
+.slide.on .score-row:nth-of-type(4) .bar i{transition-delay:.70s}
+.slide.on .score-row:nth-of-type(5) .bar i{transition-delay:.80s}
+.slide.on .score-row:nth-of-type(6) .bar i{transition-delay:.90s}
+.slide.on .sub-row:nth-of-type(1) .bar i{transition-delay:.45s}
+.slide.on .sub-row:nth-of-type(2) .bar i{transition-delay:.55s}
+.slide.on .sub-row:nth-of-type(3) .bar i{transition-delay:.65s}
+.slide.on .sub-row:nth-of-type(4) .bar i{transition-delay:.75s}
+.slide.on .leak-row:nth-child(2) .leak-bar i{transition-delay:.35s}
+.slide.on .leak-row:nth-child(3) .leak-bar i{transition-delay:.50s}
+.slide.on .leak-row:nth-child(4) .leak-bar i{transition-delay:.65s}
+.slide.on .leak-row:nth-child(5) .leak-bar i{transition-delay:.80s}
+
+/* vertical bars grow */
+.dist .db i,.spark i{transform:scaleY(0);transform-origin:bottom center;transition:transform .8s cubic-bezier(.25,.8,.25,1);}
+.slide.on .dist .db i,.slide.on .spark i{transform:scaleY(1);}
+.slide.on .dist .db:nth-child(1) i{transition-delay:.40s}.slide.on .dist .db:nth-child(2) i{transition-delay:.50s}
+.slide.on .dist .db:nth-child(3) i{transition-delay:.60s}.slide.on .dist .db:nth-child(4) i{transition-delay:.70s}
+.slide.on .dist .db:nth-child(5) i{transition-delay:.80s}
+.slide.on .spark i:nth-child(1){transition-delay:.45s}.slide.on .spark i:nth-child(2){transition-delay:.53s}
+.slide.on .spark i:nth-child(3){transition-delay:.61s}.slide.on .spark i:nth-child(4){transition-delay:.69s}
+.slide.on .spark i:nth-child(5){transition-delay:.77s}.slide.on .spark i:nth-child(6){transition-delay:.85s}
+
+/* lead map life */
+.slide.on .mdot.clinic{animation:ping 2.6s ease-out infinite .8s;}
+.slide.on .mdot.o,.slide.on .mdot.g,.slide.on .mdot.v{animation:dotPulse 3.2s ease-in-out infinite;}
+.slide.on .mdot:nth-of-type(3){animation-delay:.4s}.slide.on .mdot:nth-of-type(5){animation-delay:.9s}
+.slide.on .mdot:nth-of-type(7){animation-delay:1.4s}.slide.on .mdot:nth-of-type(9){animation-delay:1.9s}
+.slide.on .mdot:nth-of-type(11){animation-delay:2.4s}
+.slide.on .blob{animation:breathe 6s ease-in-out infinite;}
+.slide.on .blob:nth-of-type(2){animation-delay:-2s}.slide.on .blob:nth-of-type(3){animation-delay:-4s}
+
+/* journey builder canvas life */
+.jwire{background:repeating-linear-gradient(180deg,rgba(255,255,255,.35) 0 4px,transparent 4px 8px);
+  background-size:1px 8px;animation:dashFlow 1.2s linear infinite;}
+.jwire .plus{animation:plusPulse 2.2s ease-in-out infinite;}
+
+/* bridge step numbers pulse once revealed */
+.slide.on .bstep:nth-child(2) .bnum{animation:stepIn .55s cubic-bezier(.3,.7,.3,1) both .48s, ping 2.8s ease-out infinite 1.4s;}
+
+@media (prefers-reduced-motion:reduce){
+  .slide .jstep,.slide .bstep,.slide .voice-line,.slide .consult-row,.slide .leak-row,
+  .slide .temp,.slide .col,.slide .ref-col,.slide .cs-col,.slide .bubble{opacity:1;}
+  .bar i,.leak-bar i,.dist .db i,.spark i{transform:none;}
+}
+
 /* controls */
 .controls{position:fixed;bottom:0;left:var(--rail);right:0;z-index:50;display:flex;align-items:center;gap:16px;padding:16px 28px calc(16px + env(safe-area-inset-bottom,0px));}
 .progress{flex:1;height:2px;border-radius:100px;background:rgba(255,255,255,.09);overflow:hidden;}
