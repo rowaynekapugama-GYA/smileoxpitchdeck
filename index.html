@@ -8,14 +8,15 @@
 <meta property="og:title" content="SmileOX. The patient experience platform for dental clinics.">
 <meta property="og:description" content="Every patient journey. One platform. Built exclusively for dental clinics.">
 <meta property="og:type" content="website">
-<!-- SHARE PREVIEW: after deploying, for best results on WhatsApp/Facebook change og-image.jpg below to the full URL, e.g. https://YOURNAME.github.io/REPO/og-image.jpg -->
-<meta property="og:image" content="og-image.jpg">
+<meta property="og:url" content="https://why.smileoxpxm.com/">
+<meta property="og:image" content="https://why.smileoxpxm.com/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SmileOX. The patient experience platform for dental clinics.">
 <meta name="twitter:description" content="Every patient journey. One platform. Built exclusively for dental clinics.">
-<meta name="twitter:image" content="og-image.jpg">
+<meta name="twitter:image" content="https://why.smileoxpxm.com/og-image.jpg">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 <title>SmileOX. The patient experience platform for dental clinics.</title>
@@ -271,6 +272,58 @@ h1 .g{background:linear-gradient(100deg,var(--ox-bright),var(--teal));-webkit-ba
 .wave i:nth-child(5){height:13px;animation-delay:.6s}
 @keyframes wv{0%,100%{transform:scaleY(.5)}50%{transform:scaleY(1)}}
 
+
+/* journey timelines */
+.jgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;}
+.jstep{padding:15px 15px 14px;border-radius:18px;position:relative;display:flex;flex-direction:column;}
+.jstep .jtop{display:flex;align-items:center;gap:9px;margin-bottom:6px;}
+.jstep .jn{font-family:'Spline Sans Mono',monospace;font-size:11px;font-weight:600;color:var(--ox-bright);
+  width:26px;height:26px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;
+  background:rgba(63,191,149,.13);border:1px solid rgba(63,191,149,.35);}
+.jstep .jt{font-size:13.5px;font-weight:700;line-height:1.25;}
+.jstep .jc{font-size:11.5px;color:var(--faint);line-height:1.45;margin-bottom:10px;}
+.jstep .jviz{margin-top:auto;}
+.jstep .jarrow{position:absolute;top:14px;right:12px;color:rgba(63,191,149,.55);}
+/* meta ad micro mock */
+.adcard{border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:9px;}
+.adcard .ah{display:flex;align-items:center;gap:7px;margin-bottom:6px;}
+.adcard .ah .av{width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--ox));flex:0 0 auto;}
+.adcard .ah b{font-size:10.5px;display:block;line-height:1.1;}
+.adcard .ah span{font-size:8.5px;color:var(--faint);}
+.adcard .atxt{font-size:10px;color:var(--mist);line-height:1.4;margin-bottom:7px;}
+.adcard .aimg{height:58px;border-radius:8px;border:1px solid rgba(255,255,255,.1);margin-bottom:7px;}
+.adcard .acta{display:flex;justify-content:space-between;align-items:center;font-size:9.5px;color:var(--faint);}
+.adcard .acta b{font-size:9.5px;padding:4px 10px;border-radius:7px;background:rgba(255,255,255,.09);color:var(--paper);}
+/* landing page micro mock */
+.lp{border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);overflow:hidden;}
+.lp .lurl{display:flex;align-items:center;gap:5px;padding:6px 9px;border-bottom:1px solid rgba(255,255,255,.08);}
+.lp .lurl i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.22);display:inline-block;}
+.lp .lurl span{font-family:'Spline Sans Mono',monospace;font-size:8px;color:var(--faint);margin-left:4px;}
+.lp .lbody{padding:9px;}
+.lp .lh{font-size:11px;font-weight:700;margin-bottom:6px;}
+.lp .lfield{height:19px;border-radius:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  margin-bottom:5px;font-size:8.5px;color:var(--faint);display:flex;align-items:center;padding:0 7px;}
+.lp .lbtn{height:21px;border-radius:6px;background:linear-gradient(135deg,var(--ox-bright),var(--ox));
+  display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:#06110D;}
+/* small sms bubbles */
+.sms-mini .bubble{font-size:10.5px;padding:7px 10px;max-width:92%;border-radius:11px;}
+.sms-mini{display:flex;flex-direction:column;gap:5px;}
+/* mini photo row */
+.mini-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:7px;}
+.mini-photos .photo{border-radius:8px;}
+.mini-photos .photo b{left:4px;bottom:3px;font-size:7px;padding:1px 4px;}
+/* mini rows */
+.jrow{display:flex;align-items:center;gap:8px;padding:7px 9px;border-radius:9px;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);margin-bottom:5px;}
+.jrow:last-child{margin-bottom:0}
+.jrow .ji2{width:22px;height:22px;border-radius:7px;display:flex;align-items:center;justify-content:center;
+  background:rgba(63,191,149,.14);color:var(--ox-bright);flex:0 0 auto;}
+.jrow p{flex:1;font-size:10px;color:var(--mist);line-height:1.35;}
+.jrow p b{display:block;font-size:10.5px;color:var(--paper);}
+.jrow .tag{font-size:8px;padding:3px 6px;}
+.jlede{font-size:15px;line-height:1.6;color:var(--mist);max-width:74ch;margin-bottom:26px;}
+.jlede b{color:var(--paper);font-weight:600;}
+
 /* journey flow builder */
 .jf{padding:22px;position:relative;}
 .jf-canvas{position:relative;border-radius:16px;border:1px solid rgba(255,255,255,.08);padding:22px;
@@ -460,6 +513,7 @@ h1 .g{background:linear-gradient(100deg,var(--ox-bright),var(--teal));-webkit-ba
   .board,.board.six{grid-template-columns:1fr 1fr;}
   .ref-cols{grid-template-columns:1fr 1fr !important;}
   .jf-canvas{grid-template-columns:1fr;}
+  .jgrid{grid-template-columns:1fr;}
   .dicom-body{grid-template-columns:1fr;}
   .dicom-side{border-left:0;border-top:1px solid rgba(255,255,255,.08);}
   .kpi4{grid-template-columns:1fr 1fr;}
@@ -510,8 +564,191 @@ h1 .g{background:linear-gradient(100deg,var(--ox-bright),var(--teal));-webkit-ba
     </div></div>
   </section>
 
+
+  <!-- ===================== PATIENT JOURNEY ===================== -->
+  <section class="slide" data-tab="Patient Journey" data-group="The Journey">
+    <div class="slide-inner">
+      <div class="eyebrow" data-rise>The journey &#183; 01 &#183; what the patient sees</div>
+      <h1 data-rise="2" style="max-width:24ch">From the ad to the chair, <span class="g">step by step.</span></h1>
+      <p class="jlede" data-rise="3">This is the exact end-to-end experience for a patient, from the moment your ad appears to the moment your practice confirms the booking. <b>Every step after the ad runs itself.</b></p>
+      <div class="jgrid" data-rise="4">
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">01</span><span class="jt">Sees your ad</span></div>
+          <div class="jc">Meta or Google, 9:47 pm on the couch. They tap it.</div>
+          <div class="jviz"><div class="adcard">
+            <div class="ah"><span class="av"></span><div><b>Your Clinic</b><span>Sponsored</span></div></div>
+            <div class="atxt">Invisalign Smile Event. $2,000 in inclusions plus a free consult and smile preview.</div>
+            <div class="aimg ph-front"></div>
+            <div class="acta"><span>yourclinic.com.au</span><b>Learn more</b></div>
+          </div></div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">02</span><span class="jt">Lands on your page</span></div>
+          <div class="jc">Or an in-app lead form. Name and mobile, ten seconds, done.</div>
+          <div class="jviz"><div class="lp">
+            <div class="lurl"><i></i><i></i><i></i><span>yourclinic.com.au/smile-event</span></div>
+            <div class="lbody">
+              <div class="lh">Book your Invisalign consult</div>
+              <div class="lfield">Full name</div>
+              <div class="lfield">Mobile number</div>
+              <div class="lbtn">Check availability</div>
+            </div>
+          </div></div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">03</span><span class="jt">Gets a text in seconds</span></div>
+          <div class="jc">The AI replies instantly, in your clinic's voice, and asks for what you have configured.</div>
+          <div class="jviz"><div class="sms-mini">
+            <div class="bubble ai">Hi Sarah, thanks for your interest in the Smile Event! Dr Hiral would love to see your smile first. Upload a few quick photos here: <u>your.link/s/8f2</u></div>
+            <div class="bubble them">Just did it, that was easy!</div>
+          </div></div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">04</span><span class="jt">Uploads photos &amp; details</span></div>
+          <div class="jc">Photos, treatment interest, preferred times, a holding deposit. Whatever you ask for.</div>
+          <div class="jviz">
+            <div class="mini-photos"><div class="photo ph-front"><b>FRONT</b></div><div class="photo ph-left"><b>LEFT</b></div><div class="photo ph-right"><b>RIGHT</b></div></div>
+            <div style="display:flex;gap:5px;flex-wrap:wrap">
+              <span class="ktag ok">Sat AM preferred</span><span class="ktag ok">Deposit $50</span>
+            </div>
+          </div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">05</span><span class="jt">Kept warm, automatically</span></div>
+          <div class="jc">Follow-ups, education, a dentist-reviewed Smile Summary, payment plan options. No phone tag.</div>
+          <div class="jviz"><div class="sms-mini">
+            <div class="bubble ai">Your Smile Summary from Dr Hiral is ready, Sarah. Observations and the options worth discussing: <u>your.link/ss/8f2</u></div>
+            <div style="display:flex;gap:5px;margin-top:2px"><span class="ktag">DAY 2</span><span class="ktag ok">Payment plans included</span></div>
+          </div></div>
+        </div>
+        <div class="jstep glass">
+          <div class="jtop"><span class="jn">06</span><span class="jt">Your practice confirms</span></div>
+          <div class="jc">The first human touch is the easiest one: confirming a time with a patient who is already invested.</div>
+          <div class="jviz">
+            <div class="jrow"><span class="ji2"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7"/></svg></span><p><b>Front desk calls Sarah</b>Photos and answers already on file</p><span class="tag">2 MIN CALL</span></div>
+            <div class="jrow"><span class="ji2"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg></span><p><b>Consult booked &#183; Sat 9:00 am</b>Confirmation and reminders sent for you</p><span class="tag">CONFIRMED</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CLINIC JOURNEY ===================== -->
+  <section class="slide" data-tab="Clinic Journey" data-group="The Journey">
+    <div class="slide-inner">
+      <div class="eyebrow" data-rise>The journey &#183; 02 &#183; what your team sees</div>
+      <h1 data-rise="2" style="max-width:24ch">While that happened, <span class="g">here is your team's side.</span></h1>
+      <p class="jlede" data-rise="3">Same patient, same timeline, from inside the platform. The work your front desk used to do has already happened. <b>Their job shrinks to two things: take the hot calls, and confirm bookings.</b></p>
+      <div class="jgrid" data-rise="4">
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">01</span><span class="jt">Lead lands on the board</span></div>
+          <div class="jc">The moment Sarah taps the ad, she exists in SmileOX. No importing, no copy-paste.</div>
+          <div class="jviz"><div class="kcard" style="margin:0">
+            <div class="kn">Sarah K. <span class="ktag" style="margin-left:4px">Facebook &#183; 9:47 pm</span></div>
+            <div class="kt"><span class="ktag ok">New enquiry</span><span class="ktag">Invisalign</span></div>
+          </div></div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">02</span><span class="jt">The file fills itself</span></div>
+          <div class="jc">Photos, answers, the full SMS transcript and a lead score, before anyone at the clinic has touched it.</div>
+          <div class="jviz">
+            <div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:7px">
+              <span class="ktag ok">3 photos</span><span class="ktag ok">Form complete</span><span class="ktag ok">SMS transcript</span>
+            </div>
+            <div class="jrow" style="margin:0"><span class="ji2"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l1.9 5.8H20l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8L4 7.8h6.1z"/></svg></span><p><b>Lead score 78/100 &#183; WARM</b>Recalculates as she engages</p></div>
+          </div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">03</span><span class="jt">Team takes the hot calls</span></div>
+          <div class="jc">A ranked list, or a Lead Bridge call the moment the lead arrives. Press 1 and speak to Sarah live.</div>
+          <div class="jviz">
+            <div class="jrow"><span class="ji2">1</span><p><b>Sarah K. &#183; 78</b>Photos in, deposit paid</p><span class="tag">CALL FIRST</span></div>
+            <div class="jrow"><span class="ji2">2</span><p><b>Tom R. &#183; 51</b>No photos yet, AI following up</p></div>
+          </div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">04</span><span class="jt">Dentist reviews in minutes</span></div>
+          <div class="jc">Observations and options recorded against the photos, compiled into a Smile Summary, sent from your clinic.</div>
+          <div class="jviz">
+            <div class="jrow"><span class="ji2"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/></svg></span><p><b>Reviewed by Dr Hiral</b>Crowding noted &#183; aligners to discuss</p><span class="tag">4 MIN</span></div>
+            <div class="jrow"><span class="ji2"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4zM4 6l8 7 8-7"/></svg></span><p><b>Smile Summary emailed</b>Keeps the lead warm with real value</p><span class="tag">SENT</span></div>
+          </div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">05</span><span class="jt">Case tracked to the dollar</span></div>
+          <div class="jc">From consult to treatment plan to finance to the chair, on one board, with days-in-stage warnings.</div>
+          <div class="jviz"><div class="kcard" style="margin:0">
+            <div class="kn">Sarah K. &#183; Clear aligners</div>
+            <div class="kt"><span class="ktag ok">$7,400</span><span class="ktag">Treatment plan</span><span class="ktag">2d in stage</span></div>
+          </div></div>
+        </div>
+        <div class="jstep glass">
+          <div class="jtop"><span class="jn">06</span><span class="jt">Handover to your PMS</span></div>
+          <div class="jc">SmileOX qualifies the patient. Your practice management software treats them. The booking syncs across.</div>
+          <div class="jviz">
+            <div class="jrow" style="margin:0"><span class="ji2"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M12 4l8 8-8 8"/></svg></span><p><b>Appointment synced to your PMS</b>Structured profile, history attached</p><span class="tag">SYNCED</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MARKETING JOURNEY ===================== -->
+  <section class="slide" data-tab="Marketing Journey" data-group="The Journey">
+    <div class="slide-inner">
+      <div class="eyebrow" data-rise>The journey &#183; 03 &#183; what marketing sees</div>
+      <h1 data-rise="2" style="max-width:24ch">For whoever runs your ads, <span class="g">it plugs straight in.</span></h1>
+      <p class="jlede" data-rise="3">Whether that is an agency or someone in-house, the integration is the easy part, and for the first time <b>the ad spend is measured in bookings, not clicks</b>.</p>
+      <div class="jgrid" data-rise="4">
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">01</span><span class="jt">Connect the ad accounts</span></div>
+          <div class="jc">Meta lead forms and Google connect natively. No middleware, no Zapier, no CSV exports.</div>
+          <div class="jviz"><div style="display:flex;gap:5px;flex-wrap:wrap">
+            <span class="ktag ok">Meta connected</span><span class="ktag ok">Google connected</span><span class="ktag ok">Website forms</span><span class="ktag ok">Web chat</span>
+          </div></div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">02</span><span class="jt">Leads flow in live</span></div>
+          <div class="jc">Every campaign, ad set and ad carries through to the lead, so attribution is automatic.</div>
+          <div class="jviz"><div class="jrow" style="margin:0"><span class="ji2"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span><p><b>Sarah K. &#183; Smile Event &#183; Ad 3</b>Captured and answered in 38 seconds</p><span class="tag">LIVE</span></div></div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">03</span><span class="jt">Quality, not just volume</span></div>
+          <div class="jc">Lead scores per campaign show which ads bring patients and which bring tyre kickers.</div>
+          <div class="jviz">
+            <div class="sub-row"><span class="sn" style="flex-basis:86px">Smile Event</span><span class="bar"><i style="width:84%"></i></span><span class="sv">71</span></div>
+            <div class="sub-row" style="margin:0"><span class="sn" style="flex-basis:86px">Generic offer</span><span class="bar"><i style="width:38%"></i></span><span class="sv">34</span></div>
+          </div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">04</span><span class="jt">Spend to bookings, visible</span></div>
+          <div class="jc">Spend, cost per lead and cost per booking sit on the clinic's dashboard. Full transparency, both sides.</div>
+          <div class="jviz"><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5px">
+            <div class="k4" style="padding:8px"><div class="kk">Spend</div><div class="kn" style="font-size:14px">$3,120</div></div>
+            <div class="k4" style="padding:8px"><div class="kk">Cost/lead</div><div class="kn" style="font-size:14px">$49</div></div>
+            <div class="k4" style="padding:8px"><div class="kk">Bookings</div><div class="kn" style="font-size:14px;color:var(--ox-bright)">21</div></div>
+          </div></div>
+        </div>
+        <div class="jstep glass"><span class="jarrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="jtop"><span class="jn">05</span><span class="jt">Suburb-level targeting intel</span></div>
+          <div class="jc">The Lead Map shows where patients actually come from, feeding the next campaign's geo targeting.</div>
+          <div class="jviz"><div style="display:flex;gap:5px;flex-wrap:wrap">
+            <span class="ktag ok">Abbotsford 7</span><span class="ktag ok">Burwood 6</span><span class="ktag">Campsie 3</span><span class="ktag hot">Gap: Strathfield</span>
+          </div></div>
+        </div>
+        <div class="jstep glass">
+          <div class="jtop"><span class="jn">06</span><span class="jt">Always-on presence</span></div>
+          <div class="jc">Between campaigns: AI-assisted social content, Google profile posts, review replies and local search visibility.</div>
+          <div class="jviz"><div style="display:flex;gap:5px;flex-wrap:wrap">
+            <span class="ktag ok">Social content</span><span class="ktag ok">GBP posts</span><span class="ktag ok">Review replies</span><span class="ktag ok">Local SEO</span>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== 2 PROBLEM ===================== -->
-  <section class="slide" data-tab="The Problem" data-group="The Story">
+  <section class="slide" data-tab="The Problem" data-group="Why Switch">
     <div class="slide-inner"><div class="cols">
       <div>
         <div class="eyebrow" data-rise>The problem</div>
@@ -537,7 +774,7 @@ h1 .g{background:linear-gradient(100deg,var(--ox-bright),var(--teal));-webkit-ba
   </section>
 
   <!-- ===================== 3 ONE PLATFORM ===================== -->
-  <section class="slide" data-tab="One Platform" data-group="The Story">
+  <section class="slide" data-tab="One Platform" data-group="Why Switch">
     <div class="slide-inner">
       <div class="eyebrow" data-rise>One platform</div>
       <h1 data-rise="2" style="max-width:20ch">Replace the stack. <span class="g">Keep your PMS.</span></h1>
